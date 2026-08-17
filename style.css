@@ -1,0 +1,659 @@
+@import url("https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;600;700;800;900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #a54b35 #171717;
+}
+
+body {
+  margin: 0;
+  font-family: "Gothic A1", sans-serif;
+  background: #171717;
+  color: #f4eee3;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171717;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b6258;
+  border: 2px solid #171717;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d34a35;
+}
+
+section {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: rgba(17, 17, 17, 0.92);
+  border-bottom: 1px solid rgba(244, 238, 227, 0.15);
+}
+
+.navbar-brand img {
+  width: 170px;
+}
+
+.nav-link {
+  position: relative;
+  color: #f4eee3;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 0 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #d34a35;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d34a35;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-toggler {
+  border: 1px solid #f4eee3;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+#home {
+  background: #171717;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("images/hero-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.65);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-left: 8%;
+  padding-top: 60px;
+}
+
+.hero-label {
+  display: inline-block;
+  color: #d7c6a3;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  margin: 0;
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 0.95;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #d34a35;
+}
+
+.hero-content p {
+  max-width: 520px;
+  margin-top: 30px;
+  margin-bottom: 35px;
+  color: #ddd3c2;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #171717;
+  background: #f4eee3;
+  padding: 15px 24px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.hero-button i {
+  transition: transform 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #e50914;
+  color: #fff;
+}
+
+.hero-button:hover i {
+  transform: translateX(6px);
+}
+
+#gallery {
+  background: #eee5d6;
+  color: #1d1d1b;
+}
+
+.gallery-container {
+  padding-top: 120px;
+  padding-bottom: 100px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.section-number {
+  color: #a54b35;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  margin: 10px 0 0;
+  font-size: clamp(45px, 6vw, 75px);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.section-heading h2 span {
+  color: #a54b35;
+}
+
+.section-heading p {
+  max-width: 350px;
+  margin: 0;
+  color: #696158;
+  line-height: 1.7;
+}
+
+.car-card {
+  height: 100%;
+  overflow: hidden;
+  background: #f7f1e7;
+  border: 1px solid #d8cdbb;
+  border-radius: 0;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-6px);
+  border-color: #a54b35;
+}
+
+.car-image {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: #252525;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.car-card:hover .car-image img {
+  transform: scale(1.06);
+}
+
+.car-badge {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  padding: 6px 10px;
+  background: #f4eee3;
+  color: #1d1d1b;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.car-info {
+  position: relative;
+  padding: 22px;
+}
+
+.car-number {
+  position: absolute;
+  right: 20px;
+  top: 22px;
+  color: #b5a897;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.car-info h3 {
+  max-width: 85%;
+  margin-bottom: 10px;
+  font-size: 21px;
+  font-weight: 900;
+}
+
+.car-info p {
+  min-height: 48px;
+  margin-bottom: 20px;
+  color: #746d63;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.details-button {
+  border: 0;
+  border-bottom: 1px solid #1d1d1b;
+  background: transparent;
+  color: #1d1d1b;
+  padding: 5px 0;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  transition:
+    color 0.3s ease,
+    padding 0.3s ease;
+}
+
+.details-button i {
+  margin-left: 8px;
+}
+
+.details-button:hover {
+  color: #a54b35;
+  padding-left: 8px;
+}
+
+.wide-card .car-image {
+  height: 300px;
+}
+
+#categories {
+  background: #5d654c;
+  color: #f4eee3;
+}
+
+.category-heading span {
+  color: #d9cda9;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.category-heading h2 {
+  margin-top: 15px;
+  font-size: clamp(45px, 6vw, 70px);
+  font-weight: 800;
+}
+
+.category-heading strong {
+  color: #e2c58b;
+  font-weight: 900;
+}
+
+.category-card {
+  position: relative;
+  min-height: 300px;
+  padding: 35px;
+  border: 1px solid rgba(244, 238, 227, 0.4);
+  background: rgba(24, 28, 21, 0.35);
+  transition: 0.35s ease;
+}
+
+.category-card i {
+  font-size: 42px;
+  color: #e2c58b;
+}
+
+.category-card span {
+  position: absolute;
+  top: 35px;
+  right: 35px;
+  color: #d9cda9;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.category-card h3 {
+  margin-top: 70px;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.category-card p {
+  max-width: 300px;
+  color: #d8d4c7;
+  line-height: 1.7;
+}
+
+.category-one:hover {
+  background: #3f4635;
+  border-color: #e2c58b;
+}
+
+.category-two:hover {
+  transform: rotate(-1deg);
+  background: #4d543f;
+}
+
+.category-three:hover {
+  border-radius: 30px;
+  background: #515944;
+}
+
+#about {
+  background: #c9b69b;
+  color: #2a2621;
+}
+
+.about-label {
+  color: #8c422d;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+#about h2 {
+  margin-top: 18px;
+  font-size: clamp(50px, 7vw, 85px);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+#about h2 span {
+  display: block;
+  color: #8c422d;
+}
+
+.about-intro {
+  max-width: 500px;
+  margin-top: 30px;
+  color: #5e5347;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.accordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-border-color: #9e8c75;
+  --bs-accordion-color: #2a2621;
+  --bs-accordion-btn-color: #2a2621;
+  --bs-accordion-active-bg: #e4d6c2;
+  --bs-accordion-active-color: #8c422d;
+}
+
+.accordion-button {
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-body {
+  color: #5e5347;
+  line-height: 1.8;
+}
+
+#contact {
+  background: #1d2830;
+  color: #f2eadc;
+}
+
+.contact-label {
+  color: #d6b06a;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+#contact h2 {
+  margin-top: 18px;
+  font-size: clamp(50px, 7vw, 80px);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+#contact h2 span {
+  display: block;
+  color: #d6b06a;
+}
+
+#contact p {
+  max-width: 500px;
+  margin-top: 30px;
+  color: #bfc5c7;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.contact-form {
+  padding: 35px;
+  background: #f2eadc;
+  color: #1d2830;
+}
+
+.form-label {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.form-control {
+  border: 0;
+  border-bottom: 2px solid #b8aa96;
+  border-radius: 0;
+  background: transparent;
+  color: #1d2830;
+  padding: 12px 0;
+}
+
+.form-control:focus {
+  border-color: #a54b35;
+  background: transparent;
+  box-shadow: none;
+}
+
+.contact-button {
+  border: 1px solid #1d2830;
+  background: #1d2830;
+  color: #f2eadc;
+  padding: 14px 22px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.contact-button i {
+  margin-left: 10px;
+}
+
+.contact-button:hover {
+  background: #a54b35;
+  border-color: #a54b35;
+}
+
+.modal-content {
+  background: #eee5d6;
+  color: #1d1d1b;
+  border: 0;
+  border-radius: 0;
+}
+
+.modal-header {
+  border-bottom: 1px solid #d2c5b3;
+  padding: 25px 30px;
+}
+
+.modal-label {
+  color: #a54b35;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.modal-title,
+.modal-header h2 {
+  margin: 5px 0 0;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.modal-body {
+  padding: 30px;
+}
+
+.modal-body img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  margin-bottom: 25px;
+}
+
+.modal-body p {
+  color: #665e55;
+  line-height: 1.8;
+}
+
+.modal-footer {
+  border-top: 1px solid #d2c5b3;
+  padding: 20px 30px;
+}
+
+.modal-close-button {
+  border: 0;
+  background: #1d1d1b;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+@media (max-width: 991px) {
+  .navbar {
+    background: #171717;
+  }
+
+  .navbar-nav {
+    padding: 20px 0;
+    gap: 8px;
+  }
+
+  .nav-link {
+    padding: 10px 0 !important;
+  }
+
+  .hero-content {
+    padding-left: 7%;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .wide-card .car-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand img {
+    width: 140px;
+  }
+
+  .hero-content {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .gallery-container {
+    padding-top: 100px;
+  }
+
+  .section-heading h2 {
+    font-size: 48px;
+  }
+
+  .car-image,
+  .wide-card .car-image {
+    height: 230px;
+  }
+
+  .category-card {
+    min-height: 250px;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+
+  .modal-body img {
+    height: 280px;
+  }
+}

@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>RoadSide | Cars & Transportation</title>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container-fluid px-4 px-lg-5">
+        <a class="navbar-brand" href="#home">
+          <img src="images/logo.png" alt="RoadSide Logo" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#categories">Categories</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home">
+      <div class="hero">
+        <div class="container-fluid h-100">
+          <div class="row h-100 align-items-center">
+            <div class="col-12 col-md-8 col-lg-6 hero-content">
+              <span class="hero-label"> ROADSIDE AUTOMOTIVE GALLERY </span>
+
+              <h1>
+                DRIVEN BY
+                <span>PASSION</span>
+              </h1>
+
+              <p>
+                Explore powerful machines, iconic rides, and the world of
+                transportation.
+              </p>
+
+              <a href="#gallery" class="hero-button">
+                EXPLORE GALLERY
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container-fluid px-4 px-lg-5 gallery-container">
+        <div class="section-heading">
+          <div>
+            <span class="section-number">01 / COLLECTION</span>
+
+            <h2>
+              THE
+              <span>GARAGE</span>
+            </h2>
+          </div>
+
+          <p>
+            A collection of machines defined by design, performance, and
+            character.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="car-card">
+              <div class="car-image">
+                <img
+                  src="images/cars/lamborghini-huracan.jpg"
+                  alt="Lamborghini Huracán"
+                />
+
+                <span class="car-badge"> SUPERCAR </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">01</span>
+
+                <h3>Lamborghini Huracán</h3>
+
+                <p>Italian V10 performance with unmistakable design.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Lamborghini Huracán"
+                  data-description="The Lamborghini Huracán is an Italian supercar recognized for its aggressive styling, naturally aspirated V10 engine, and performance-focused character."
+                  data-image="images/cars/lamborghini-huracan.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="car-card">
+              <div class="car-image">
+                <img
+                  src="images/cars/ford-mustang-gt.jpg"
+                  alt="Ford Mustang GT"
+                />
+
+                <span class="car-badge"> MUSCLE </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">02</span>
+
+                <h3>Ford Mustang GT</h3>
+
+                <p>American muscle with modern performance.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Ford Mustang GT"
+                  data-description="The Ford Mustang GT represents American muscle with a powerful engine, aggressive styling, and a long-standing performance heritage."
+                  data-image="images/cars/ford-mustang-gt.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-4">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/nissan-gtr.jpg" alt="Nissan GT-R R35" />
+
+                <span class="car-badge"> PERFORMANCE </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">03</span>
+
+                <h3>Nissan GT-R R35</h3>
+
+                <p>Japanese engineering built around speed.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Nissan GT-R R35"
+                  data-description="The Nissan GT-R R35 is a legendary Japanese performance car known for its twin-turbo V6, advanced all-wheel-drive system, and distinctive styling."
+                  data-image="images/cars/nissan-gtr.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/bmw-m4.jpg" alt="BMW M4 Competition" />
+
+                <span class="car-badge"> LUXURY </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">04</span>
+
+                <h3>BMW M4 Competition</h3>
+
+                <p>German engineering with everyday practicality.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="BMW M4 Competition"
+                  data-description="The BMW M4 Competition combines luxury, technology, and high-performance engineering in a two-door sports coupe."
+                  data-image="images/cars/bmw-m4.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/audi-r8.jpg" alt="Audi R8" />
+
+                <span class="car-badge"> SUPERCAR </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">05</span>
+
+                <h3>Audi R8</h3>
+
+                <p>A balance of luxury and supercar performance.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Audi R8"
+                  data-description="The Audi R8 is a performance-focused sports car combining Audi's technology, luxury, and supercar performance."
+                  data-image="images/cars/audi-r8.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 col-lg-3">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/toyota-supra.jpg" alt="Toyota GR Supra" />
+
+                <span class="car-badge"> SPORTS </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">06</span>
+
+                <h3>Toyota GR Supra</h3>
+
+                <p>Modern performance inspired by a legendary name.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Toyota GR Supra"
+                  data-description="The Toyota GR Supra is a modern rear-wheel-drive sports car with a design inspired by the legendary Supra heritage."
+                  data-image="images/cars/toyota-supra.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 col-lg-3">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/range-rover.jpg" alt="Range Rover" />
+
+                <span class="car-badge"> SUV </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">07</span>
+
+                <h3>Range Rover</h3>
+
+                <p>Luxury, comfort, and all-terrain capability.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Range Rover"
+                  data-description="Range Rover combines luxury, comfort, distinctive design, and all-terrain capability."
+                  data-image="images/cars/range-rover.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 col-lg-3">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/porsche-911.jpg" alt="Porsche 911" />
+
+                <span class="car-badge"> ICON </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">08</span>
+
+                <h3>Porsche 911</h3>
+
+                <p>Timeless design with legendary performance.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Porsche 911"
+                  data-description="The Porsche 911 is one of the most recognizable sports cars in automotive history, known for its distinctive silhouette and performance."
+                  data-image="images/cars/porsche-911.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-6">
+            <div class="car-card wide-card">
+              <div class="car-image">
+                <img
+                  src="images/cars/mercedes-amg-gt.jpg"
+                  alt="Mercedes-AMG GT"
+                />
+
+                <span class="car-badge"> GRAND TOURER </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">09</span>
+
+                <h3>Mercedes-AMG GT</h3>
+
+                <p>Long-distance luxury with serious performance.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Mercedes-AMG GT"
+                  data-description="The Mercedes-AMG GT blends luxury, grand touring comfort, and high-performance engineering."
+                  data-image="images/cars/mercedes-amg-gt.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-6">
+            <div class="car-card wide-card">
+              <div class="car-image">
+                <img
+                  src="images/cars/corvette-stingray.jpg"
+                  alt="Chevrolet Corvette Stingray"
+                />
+
+                <span class="car-badge"> AMERICAN </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">10</span>
+
+                <h3>Chevrolet Corvette Stingray</h3>
+
+                <p>Bold American performance with a mid-engine layout.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Chevrolet Corvette Stingray"
+                  data-description="The Chevrolet Corvette Stingray is an American performance car recognized for its mid-engine layout and aggressive design."
+                  data-image="images/cars/corvette-stingray.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/mazda-mx5.jpg" alt="Mazda MX-5 Miata" />
+
+                <span class="car-badge"> ROADSTER </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">11</span>
+
+                <h3>Mazda MX-5 Miata</h3>
+
+                <p>Lightweight, simple, and built for driving.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Mazda MX-5 Miata"
+                  data-description="The Mazda MX-5 Miata is a lightweight two-seat roadster focused on simple and enjoyable driving."
+                  data-image="images/cars/mazda-mx5.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="car-card">
+              <div class="car-image">
+                <img src="images/cars/tesla-model-s.jpg" alt="Tesla Model S" />
+
+                <span class="car-badge"> ELECTRIC </span>
+              </div>
+
+              <div class="car-info">
+                <span class="car-number">12</span>
+
+                <h3>Tesla Model S</h3>
+
+                <p>Electric performance and modern technology.</p>
+
+                <button
+                  class="details-button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#carModal"
+                  data-title="Tesla Model S"
+                  data-description="The Tesla Model S is an electric performance sedan focused on acceleration, range, and technology."
+                  data-image="images/cars/tesla-model-s.jpg"
+                >
+                  VIEW CAR
+                  <i class="bi bi-arrow-up-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories">
+      <div
+        class="container min-vh-100 d-flex flex-column justify-content-center"
+      >
+        <div class="category-heading text-center">
+          <span>02 / CATEGORIES</span>
+
+          <h2>
+            FIND YOUR
+            <strong>DRIVE.</strong>
+          </h2>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-12 col-md-4">
+            <div class="category-card category-one">
+              <i class="bi bi-speedometer2"></i>
+
+              <span>01</span>
+
+              <h3>PERFORMANCE</h3>
+
+              <p>Machines designed around speed, power, and handling.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="category-card category-two">
+              <i class="bi bi-gem"></i>
+
+              <span>02</span>
+
+              <h3>LUXURY</h3>
+
+              <p>Refined vehicles where comfort meets performance.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="category-card category-three">
+              <i class="bi bi-lightning-charge"></i>
+
+              <span>03</span>
+
+              <h3>ELECTRIC</h3>
+
+              <p>Modern transportation powered by electricity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container min-vh-100 d-flex align-items-center">
+        <div class="row align-items-center g-5 w-100">
+          <div class="col-12 col-lg-6">
+            <span class="about-label"> 03 / ABOUT ROADSIDE </span>
+
+            <h2>
+              NOT JUST
+              <span>CARS.</span>
+            </h2>
+
+            <p class="about-intro">
+              RoadSide is a visual showcase dedicated to the machines that move
+              people forward.
+            </p>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="accordion" id="aboutAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#aboutOne"
+                  >
+                    WHAT IS ROADSIDE?
+                  </button>
+                </h2>
+
+                <div
+                  id="aboutOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#aboutAccordion"
+                >
+                  <div class="accordion-body">
+                    RoadSide is a gallery website that showcases cars and
+                    transportation through photography and visual design.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#aboutTwo"
+                  >
+                    WHAT DO WE SHOW?
+                  </button>
+                </h2>
+
+                <div
+                  id="aboutTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#aboutAccordion"
+                >
+                  <div class="accordion-body">
+                    Our collection includes sports cars, luxury vehicles, SUVs,
+                    muscle cars, roadsters, and electric vehicles.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#aboutThree"
+                  >
+                    WHY ROADSIDE?
+                  </button>
+                </h2>
+
+                <div
+                  id="aboutThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#aboutAccordion"
+                >
+                  <div class="accordion-body">
+                    Because every vehicle has its own identity, history, and
+                    character.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container min-vh-100 d-flex align-items-center">
+        <div class="row w-100 align-items-center g-5">
+          <div class="col-12 col-lg-6">
+            <span class="contact-label"> 04 / GET IN TOUCH </span>
+
+            <h2>
+              HAVE A
+              <span>FAVORITE?</span>
+            </h2>
+
+            <p>
+              Tell us which car deserves a place in the RoadSide collection.
+            </p>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <form class="contact-form">
+              <div class="mb-4">
+                <label class="form-label"> YOUR NAME </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter your name"
+                />
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label"> EMAIL </label>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter your email"
+                />
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label"> MESSAGE </label>
+
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Tell us about your favorite car"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-button">
+                SEND MESSAGE
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="carModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <span class="modal-label"> ROADSIDE COLLECTION </span>
+
+              <h2 id="carModalLabel">Car Name</h2>
+            </div>
+
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <div class="modal-body">
+            <img id="modalImage" src="" alt="" />
+
+            <p id="modalDescription"></p>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="modal-close-button"
+              data-bs-dismiss="modal"
+            >
+              CLOSE
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      const carModal = document.getElementById("carModal");
+
+      carModal.addEventListener("show.bs.modal", function (event) {
+        const button = event.relatedTarget;
+
+        const title = button.getAttribute("data-title");
+        const description = button.getAttribute("data-description");
+        const image = button.getAttribute("data-image");
+
+        document.getElementById("carModalLabel").textContent = title;
+
+        document.getElementById("modalDescription").textContent = description;
+
+        document.getElementById("modalImage").src = image;
+
+        document.getElementById("modalImage").alt = title;
+      });
+    </script>
+  </body>
+</html>
